@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../common/page_not_found.dart';
 import '../models/screen_entity.dart';
 import 'route_names.dart';

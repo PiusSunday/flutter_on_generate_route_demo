@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// About screen displaying information about the demo application
 class AboutScreen extends StatelessWidget {
