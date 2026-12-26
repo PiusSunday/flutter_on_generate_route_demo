@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Entity class that represents a screen with its route name and widget
 /// This helps in organizing screens and their corresponding routes

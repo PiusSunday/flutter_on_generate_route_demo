@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Contact screen displaying contact information and form
 class ContactScreen extends StatelessWidget {
